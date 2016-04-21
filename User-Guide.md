@@ -45,8 +45,10 @@ __Dynamic objects__: Plug in here ANYTHING that moves/changes if you change the 
 - Meshes
 - Coloured Meshes
 
-###***STA**:
+###**STA**:
 __Static objects__: Plug in here anything that DOESN'T move/change if you change the sliders. Can be seen as your "context" model. 
+
+Supported object types: same as above :+1: 
 
 
 
