@@ -5,16 +5,17 @@
 ##Intro
 It is important to keep in mind that Speckle is a _communication_ tool and not a collaborative design tool. It is geared towards presenting your parametric design and not towards allowing others to edit your design.
 
+##_Note: This guide is written for version `0.0.2` of the exporter._
+
 Structure: 
-1. Getting Started
-2. The Speckle Exporter Component: Input Paraters, Performance Measures, Dynamic Objects, Static Objects
-3. Workflow
+- 1. Getting Started
+- 2. The Speckle Exporter Component: Input Paraters, Performance Measures, Dynamic Objects, Static Objects
+- 3. Workflow
 
 ***
 
 ##1. Getting Started
 
-_Note: This guide is written for version `0.0.2` of the exporter._
 
 If you want to download the Grasshopper components, you will need to register/login at [beta.speckle.xyz](http://beta.speckle.xyz) and then navigate to your dashboard and click on the "Download the GH Export component & example file.". 
 
@@ -23,8 +24,10 @@ Make sure you have the components properly installed (check for any blocked dlls
 ##2. The Speckle Exporter Component
 The input parameters are as follows: 
 
-![](http://i.imgur.com/6sOKvt0.png)
+
 ###**SLD**: 
+![](http://i.imgur.com/6sOKvt0.png)
+
 __The Parameters:__ Here you need to connect the sliders that vary your geometry. 
 
 ####Behavior: 
@@ -40,16 +43,20 @@ It's a simple curse. Consider the fact that your model is driven by two integer 
 
 Consider restricting your sliders' ranges carefully, and if that is still not enough, use a remap component to sample through the range in a more efficient manner (TODO). 
 
-![](http://i.imgur.com/BDfNmy1.png)
+
 ###**PRF**: 
+![](http://i.imgur.com/BDfNmy1.png)
+
 __Performance Measures:__ Here you need to connect all the **panels** that represent your evaluation criteria. 
 
 Here's a possible list of what you might want to calculate for your design: surface areas, cost calculations, floor-to-area ratio, compactness factor, volume, printing time - the sky is the limit. Whatever you can compute in grasshopper and is a numeric value can become a performance measure. 
 
 __Note__: All performance measures MUST be named Grasshopper Panel Components! 
 
-![](http://i.imgur.com/VVJGPhN.png)
+
 ###**OBJ**:
+![](http://i.imgur.com/VVJGPhN.png)
+
 __Dynamic objects__: Plug in here ANYTHING that moves/changes if you change the sliders! Simple as that. We're currently supporting the following: 
 - Points
 - Lines
@@ -71,9 +78,11 @@ Supported object types: same as above.
 Once all the inputs are connected, double click the component's icon (or right click and select "Export") from the drop down menu. NOTE: For debugging purposes grasshopper definitions are now included in the export. Un-check "Allow definition export" if you don't want this to happen. 
 
 ![](http://i.imgur.com/6L4bBQy.jpg)
+
 If there are more than 4000 instances, you will be prompted with a warning asking if you want to continue: the solution space is quite big and it might take a long time to compute and/or crash Rhino. 
 
 ![](http://i.imgur.com/J5fgkMq.jpg)
+
 You will be prompted to select an __EMPTY__ folder where Speckle can work his magic. 
 
 Speckle will now iterate through all the solutions and dump them in a .zip file that you can upload on [beta.speckle](http://beta.speckle.xyz). When the process is done it will open the file location in explorer. 
