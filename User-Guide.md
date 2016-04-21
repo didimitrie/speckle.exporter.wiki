@@ -11,9 +11,19 @@ The input parameters are as follows:
 ###**SLD**: 
 __The Parameters:__ Here you need to connect the sliders that vary your geometry. 
 
-Behavior: 
-- Integer Sliders: Speckle will iterate through ALL the values in the slider's range. I.e. if you have a slider that goes from 0 to 10, this will contribute with 11 instances.
-- Double Sliders: Speckle will iterate through 6 values within the sliders's range. I.e., if you have a slider that goes from `0.00 to 1.00` speckle will iterate it at the following values: `0.00, 0.25, 0.5, 0.75, 1.00`.
+####Behavior: 
+
+[integer slider screenshot]
+- __Integer Sliders:__ Speckle will iterate through ALL the values in the slider's range. I.e. if you have a slider that goes from `0 to 10`, this will contribute with `11 instances`.
+
+
+[double slider screenshot]
+- __Double Sliders:__ Speckle will iterate through 6 values within the sliders's range. I.e., if you have a slider that goes from `0.00 to 1.00` speckle will iterate it at the following values: `0.00, 0.25, 0.5, 0.75, 1.00`.
+
+####The Curse of Dimensionality: Does your intended audience really need that much variation?
+It's a simple curse. Consider the fact that your model is driven by two integer sliders, going from `0 to 100`. Each slider contributes `101` instances to the parameter space. This results in `101^2 = 10201` instances. __10201__! That's a lot. Imagine you now add a third slider, this time a double number. That will add `6` instances to the parameter space, blowing things up to __61206 instances__. Does your intended audience really need that much variation?
+
+Consider restricting your sliders' ranges carefully, and if that is still not enough, use a remap component to sample through the range in a more efficient manner (TODO). 
 
 ###**PRF**: 
 __Performance Measures:__ Here you need to connect all the **panels** that represent your evaluation criteria. 
