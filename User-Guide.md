@@ -20,8 +20,10 @@ __The Parameters:__ Here you need to connect the sliders that vary your geometry
 [double slider screenshot]
 - __Double Sliders:__ Speckle will iterate through 6 values within the sliders's range. I.e., if you have a slider that goes from `0.00 to 1.00` speckle will iterate it at the following values: `0.00, 0.25, 0.5, 0.75, 1.00`.
 
+- __Slider Names__: Name your sliders (right click and type something in the name box)! These will be transferred to the online viewer. If you don't do that, you will be stuck with the default `Unnamed Parameter`. Not so cool :-1: 
+
 ####The Curse of Dimensionality: Does your intended audience really need that much variation?
-It's a simple curse. Consider the fact that your model is driven by two integer sliders, going from `0 to 100`. Each slider contributes `101` instances to the parameter space. This results in `101^2 = 10201` instances. __10201__! That's a lot. Imagine you now add a third slider, this time a double number. That will add `6` instances to the parameter space, blowing things up to __61206 instances__. Does your intended audience really need that much variation?
+It's a simple curse. Consider the fact that your model is driven by two integer sliders, going from `0 to 100`. Each slider contributes `101` instances to the parameter space. This results in `101^2 = 10201` instances. __10201__!  That's a lot. Imagine you now add a third slider, this time a double number. That will add `6` instances to the parameter space, blowing things up to __61206 instances :goberserk:__. Does your intended audience really need that much variation?
 
 Consider restricting your sliders' ranges carefully, and if that is still not enough, use a remap component to sample through the range in a more efficient manner (TODO). 
 
@@ -29,5 +31,7 @@ Consider restricting your sliders' ranges carefully, and if that is still not en
 __Performance Measures:__ Here you need to connect all the **panels** that represent your evaluation criteria. 
 
 Here's a possible list of what you might want to calculate for your design: surface areas, cost calculations, floor-to-area ratio, compactness factor, volume, printing time - the sky is the limit. Whatever you can compute in grasshopper and is a numeric value can become a performance measure. 
+
+
 
 
