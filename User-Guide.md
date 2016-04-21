@@ -6,15 +6,18 @@
 It is important to keep in mind that Speckle is a _communication_ tool and not a collaborative design tool. It is geared towards presenting your parametric design and not towards allowing others to edit your design.
 
 Structure: 
-- Getting Started
-- The Speckle Exporter Component
--- Input Paraters
--- Performance Measures
--- Dynamic Objects
--- Static Objects
-- Workflow
+1. Getting Started
+2. The Speckle Exporter Component: Input Paraters, Performance Measures, Dynamic Objects, Static Objects
+3. Workflow
+
+***
 
 ##1. Getting Started
+
+_Note: This guide is written for version `0.0.2` of the exporter._
+
+If you want to download the Grasshopper components, you will need to register/login at [beta.speckle.xyz](http://beta.speckle.xyz) and then navigate to your dashboard and click on the "Download the GH Export component & example file.". 
+
 Make sure you have the components properly installed (check for any blocked dlls, etc.). For a guide on how to install Grasshopper Components, please use google.
 
 ##2. The Speckle Exporter Component
