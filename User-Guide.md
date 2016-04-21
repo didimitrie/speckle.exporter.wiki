@@ -32,6 +32,22 @@ __Performance Measures:__ Here you need to connect all the **panels** that repre
 
 Here's a possible list of what you might want to calculate for your design: surface areas, cost calculations, floor-to-area ratio, compactness factor, volume, printing time - the sky is the limit. Whatever you can compute in grasshopper and is a numeric value can become a performance measure. 
 
+__Note__: All performance measures MUST be named Grasshopper Panel Components! 
+
+###**OBJ**:
+__Dynamic objects__: Plug in here ANYTHING that moves/changes if you change the sliders! Simple as that. We're currently supporting the following: 
+- Points
+- Lines
+- Polylines
+- NurbsCurves
+- Surfaces 
+- Breps
+- Meshes
+- Coloured Meshes
+
+###***STA**:
+__Static objects__: Plug in here anything that DOESN'T move/change if you change the sliders. Can be seen as your "context" model. 
+
 
 
 
