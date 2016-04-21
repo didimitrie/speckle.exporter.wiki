@@ -45,6 +45,8 @@ __Dynamic objects__: Plug in here ANYTHING that moves/changes if you change the 
 - Meshes
 - Coloured Meshes
 
+__NOTE__: The simpler the mesh, the smaller the file size and the snappier your model will be when online :yum: You are encouraged to use the `simple mesh` grasshopper component, but that fails on a wide array of stuff, so... use it when you can. No official policy. 
+
 ###**STA**:
 __Static objects__: Plug in here anything that DOESN'T move/change if you change the sliders. Can be seen as your "context" model. 
 
