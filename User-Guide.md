@@ -5,7 +5,7 @@
 ##Intro
 It is important to keep in mind that Speckle is a _communication_ tool and not a collaborative design tool. It is geared towards presenting your parametric design and not towards allowing others to edit your design.
 
-##_Note: This guide is written for version `0.0.2` of the exporter._
+##_Note: This guide is written for version `0.0.2` of the exporter._ If you haven't done so already, make sure you [download and install the updated component](http://beta.speckle.xyz/download/Beta.Speckle.0.0.2.zip)!
 
 Structure: 
 - 1. Getting Started
