@@ -37,7 +37,7 @@ It's a simple curse. Consider the fact that your model is driven by two integer 
 
 Consider restricting your sliders' ranges carefully, and if that is still not enough, use a remap component to sample through the range in a more efficient manner (TODO). 
 
-
+![](http://i.imgur.com/BDfNmy1.png)
 ###**PRF**: 
 __Performance Measures:__ Here you need to connect all the **panels** that represent your evaluation criteria. 
 
@@ -45,6 +45,7 @@ Here's a possible list of what you might want to calculate for your design: surf
 
 __Note__: All performance measures MUST be named Grasshopper Panel Components! 
 
+![](http://i.imgur.com/VVJGPhN.png)
 ###**OBJ**:
 __Dynamic objects__: Plug in here ANYTHING that moves/changes if you change the sliders! Simple as that. We're currently supporting the following: 
 - Points
@@ -66,8 +67,10 @@ Supported object types: same as above.
 ##3. Workflow
 Once all the inputs are connected, double click the component's icon (or right click and select "Export") from the drop down menu. NOTE: For debugging purposes grasshopper definitions are now included in the export. Un-check "Allow definition export" if you don't want this to happen. 
 
+![](http://i.imgur.com/6L4bBQy.jpg)
 If there are more than 4000 instances, you will be prompted with a warning asking if you want to continue: the solution space is quite big and it might take a long time to compute and/or crash Rhino. 
 
+![](http://imgur.com/J5fgkMq)
 You will be prompted to select an __EMPTY__ folder where Speckle can work his magic. 
 
 Speckle will now iterate through all the solutions and dump them in a .zip file that you can upload on [beta.speckle](http://beta.speckle.xyz). When the process is done it will open the file location in explorer. 
