@@ -1,1 +1,0 @@
-Hello. This is the Speckle Grasshopper Exporter Wiki. 
