@@ -70,8 +70,7 @@ Once all the inputs are connected, double click the component's icon (or right c
 ![](http://i.imgur.com/6L4bBQy.jpg)
 If there are more than 4000 instances, you will be prompted with a warning asking if you want to continue: the solution space is quite big and it might take a long time to compute and/or crash Rhino. 
 
-![](http://imgur.com/J5fgkMq)
+![](http://i.imgur.com/J5fgkMq.jpg)
 You will be prompted to select an __EMPTY__ folder where Speckle can work his magic. 
 
 Speckle will now iterate through all the solutions and dump them in a .zip file that you can upload on [beta.speckle](http://beta.speckle.xyz). When the process is done it will open the file location in explorer. 
-
