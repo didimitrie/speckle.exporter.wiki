@@ -1,5 +1,7 @@
 #How to use the Speckle Grasshopper Exporter
 
+![](http://i.imgur.com/C8YEDYT.png)
+
 ##Intro
 It is important to keep in mind that Speckle is a _communication_ tool and not a collaborative design tool. It is geared towards presenting your parametric design and not towards allowing others to edit your design.
 
@@ -17,16 +19,15 @@ Make sure you have the components properly installed (check for any blocked dlls
 
 ##2. The Speckle Exporter Component
 The input parameters are as follows: 
+
+![](http://i.imgur.com/6sOKvt0.png)
 ###**SLD**: 
 __The Parameters:__ Here you need to connect the sliders that vary your geometry. 
 
 ####Behavior: 
 
-[integer slider screenshot]
 - __Integer Sliders:__ Speckle will iterate through ALL the values in the slider's range. I.e. if you have a slider that goes from `0 to 10`, this will contribute with `11 instances`.
 
-
-[double slider screenshot]
 - __Double Sliders:__ Speckle will iterate through 6 values within the sliders's range. I.e., if you have a slider that goes from `0.00 to 1.00` speckle will iterate it at the following values: `0.00, 0.25, 0.5, 0.75, 1.00`.
 
 - __Slider Names__: Name your sliders (right click and type something in the name box)! These will be transferred to the online viewer. If you don't do that, you will be stuck with the default `Unnamed Parameter`. Not so cool.
@@ -69,5 +70,4 @@ If there are more than 4000 instances, you will be prompted with a warning askin
 You will be prompted to select an __EMPTY__ folder where Speckle can work his magic. 
 
 Speckle will now iterate through all the solutions and dump them in a .zip file that you can upload on [beta.speckle](http://beta.speckle.xyz). When the process is done it will open the file location in explorer. 
-
 
