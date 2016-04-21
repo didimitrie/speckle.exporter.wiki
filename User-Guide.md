@@ -37,6 +37,7 @@ It's a simple curse. Consider the fact that your model is driven by two integer 
 
 Consider restricting your sliders' ranges carefully, and if that is still not enough, use a remap component to sample through the range in a more efficient manner (TODO). 
 
+
 ###**PRF**: 
 __Performance Measures:__ Here you need to connect all the **panels** that represent your evaluation criteria. 
 
