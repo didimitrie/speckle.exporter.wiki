@@ -3,6 +3,15 @@
 ##Intro
 It is important to keep in mind that Speckle is a _communication_ tool and not a collaborative design tool. It is geared towards presenting your parametric design and not towards allowing others to edit your design.
 
+Structure: 
+- Getting Started
+- The Speckle Exporter Component
+-- Input Paraters
+-- Performance Measures
+-- Dynamic Objects
+-- Static Objects
+- Workflow
+
 ##1. Getting Started
 Make sure you have the components properly installed (check for any blocked dlls, etc.). For a guide on how to install Grasshopper Components, please use google.
 
@@ -20,7 +29,7 @@ __The Parameters:__ Here you need to connect the sliders that vary your geometry
 [double slider screenshot]
 - __Double Sliders:__ Speckle will iterate through 6 values within the sliders's range. I.e., if you have a slider that goes from `0.00 to 1.00` speckle will iterate it at the following values: `0.00, 0.25, 0.5, 0.75, 1.00`.
 
-- __Slider Names__: Name your sliders (right click and type something in the name box)! These will be transferred to the online viewer. If you don't do that, you will be stuck with the default `Unnamed Parameter`. Not so cool :-1: 
+- __Slider Names__: Name your sliders (right click and type something in the name box)! These will be transferred to the online viewer. If you don't do that, you will be stuck with the default `Unnamed Parameter`. Not so cool.
 
 ####The Curse of Dimensionality: Does your intended audience really need that much variation?
 It's a simple curse. Consider the fact that your model is driven by two integer sliders, going from `0 to 100`. Each slider contributes `101` instances to the parameter space. This results in `101^2 = 10201` instances. __10201__!  That's a lot. Imagine you now add a third slider, this time a double number. That will add `6` instances to the parameter space, blowing things up to __61206 instances :goberserk:__. Does your intended audience really need that much variation?
@@ -50,8 +59,15 @@ __NOTE__: The simpler the mesh, the smaller the file size and the snappier your 
 ###**STA**:
 __Static objects__: Plug in here anything that DOESN'T move/change if you change the sliders. Can be seen as your "context" model. 
 
-Supported object types: same as above :+1: 
+Supported object types: same as above. 
 
+##3. Workflow
+Once all the inputs are connected, double click the component's icon (or right click and select "Export") from the drop down menu. NOTE: For debugging purposes grasshopper definitions are now included in the export. Un-check "Allow definition export" if you don't want this to happen. 
 
+If there are more than 4000 instances, you will be prompted with a warning asking if you want to continue: the solution space is quite big and it might take a long time to compute and/or crash Rhino. 
+
+You will be prompted to select an __EMPTY__ folder where Speckle can work his magic. 
+
+Speckle will now iterate through all the solutions and dump them in a .zip file that you can upload on [beta.speckle](http://beta.speckle.xyz). When the process is done it will open the file location in explorer. 
 
 
